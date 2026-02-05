@@ -1,0 +1,199 @@
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    background:#fff;
+}
+
+
+
+/* FORM BOX */
+
+form{
+    width:350px;
+    padding:0;
+    border-radius:10px;
+    overflow:hidden;
+    box-shadow:0 5px 20px rgba(0,0,0,.15);
+}
+
+/* TOP COLOR PART */
+
+form:before{
+    content:"Login";
+    display:block;
+    background:#c6cccf;
+    color:white;
+    text-align:center;
+    padding:18px;
+    font-size:20px;
+}
+
+/* INNER AREA */
+
+label{
+    display:block;
+    padding:0 25px;
+    margin-top:15px;
+    font-size:14px;
+}
+
+input[type="text"],
+input[type="password"]{
+    width:calc(100% - 50px);
+    margin:5px 25px;
+    padding:10px;
+    border:1px solid #ccc;
+    border-radius:5px;
+}
+
+button{
+    width:calc(100% - 50px);
+    margin:20px 25px;
+    padding:10px;
+    background:#28a745;
+    color:white;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#218838;
+}
+
+input[type="checkbox"]{
+    margin-left:25px;
+}
+
+form{
+    background:#f9f9f9;
+}
+
+/* registration form */
+
+/* REGISTER FORM */
+
+#registerForm{
+    width:400px;
+    border-radius:10px;
+    overflow:hidden;
+    box-shadow:0 5px 20px rgba(0,0,0,.15);
+    background:#f9f9f9;
+}
+
+/* TOP HEADER */
+
+#registerForm:before{
+    content:"Register";
+    display:block;
+    background:#bbc2c9;
+    color:white;
+    text-align:center;
+    padding:18px;
+    font-size:20px;
+}
+
+
+/* LABELS */
+
+#registerForm label{
+    display:block;
+    padding:0 25px;
+    margin-top:15px;
+    font-size:14px;
+}
+
+/* INPUTS */
+
+#registerForm input{
+    width:calc(100% - 50px);
+    margin:5px 25px;
+    padding:10px;
+    border:1px solid #ccc;
+    border-radius:5px;
+}
+
+/* BUTTON */
+
+#registerForm button{
+    width:calc(100% - 50px);
+    margin:20px 25px;
+    padding:10px;
+    background:#28a745;
+    color:white;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+#registerForm button:hover{
+    background:#218838;
+}
+
+/* LOGIN LINK */
+
+#registerForm p{
+    text-align:center;
+    padding-bottom:15px;
+}
+
+#registerForm a{
+    color:#007bff;
+    text-decoration:none;
+}
+
+/* dashboard css */
+/* DASHBOARD */
+
+.dashboard{
+    max-width:900px;
+    margin:40px auto;
+    padding:20px;
+}
+
+.dashboard h2{
+    text-align:center;
+    margin-bottom:5px;
+}
+
+.subtitle{
+    text-align:center;
+    color:#666;
+    margin-bottom:25px;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:15px;
+}
+
+.card{
+    background:#fff;
+    padding:18px;
+    border-radius:8px;
+    box-shadow:0 3px 10px rgba(0,0,0,.1);
+}
+
+.card h4{
+    margin-bottom:8px;
+    color:#007bff;
+}
+
+.card p{
+    font-size:14px;
+    line-height:1.5;
+}
+
+.logout{
+    display:block;
+    width:130px;
+    margin:30px auto;
+    text-align:center;
+    background:#dc3545;
+    color:white;
+    padding:10px;
+    border-radius:5px;
+    text-decoration:none;
+}
+
